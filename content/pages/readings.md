@@ -27,11 +27,11 @@ Introduction and Political Systems of Thought
 What is a just war? Were the wars in Iraq and Afghanistan just?
 {{< tdclose >}}{{< tdopen >}}
 
-Zinn, Howard. "[A Just Cause, Not a Just War](http://www.commondreams.org/views/2001/11/09/just-cause-not-just-war)." *The Progressive*, December 2001.
+Zinn, Howard. "{{% resource_link "7444624c-59c9-492a-baa5-d28b334991a4" "A Just Cause, Not a Just War" %}}." *The Progressive*, December 2001.
 
-Hersh, Seymore. "[The Other War](https://www.newyorker.com/magazine/2004/04/12/the-other-war)." *The New Yorker*, April 12, 2004.
+Hersh, Seymore. "{{% resource_link "f7272837-f2d3-46ea-87a4-5e474d53d52f" "The Other War" %}}." *The New Yorker*, April 12, 2004.
 
-[Principles of the Just War](http://www.mtholyoke.edu/acad/intrel/pol116/justwar.htm)
+{{% resource_link "3907aaf9-0a40-4429-9ba6-ac6a0f70e671" "Principles of the Just War" %}}
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 3
@@ -39,11 +39,11 @@ Hersh, Seymore. "[The Other War](https://www.newyorker.com/magazine/2004/04/12/t
 What is a just war? Were the wars in Iraq and Afghanistan just? (cont.)
 {{< tdclose >}}{{< tdopen >}}
 
-U.S. National Security Council. [*The National Security Strategy of the United States of America*](https://georgewbush-whitehouse.archives.gov/nsc/nss/2002/). Washington, DC, 2002.
+U.S. National Security Council. {{% resource_link "b144942e-b9c7-41b6-abc3-23eb845f5eea" "*The National Security Strategy of the United States of America*" %}}. Washington, DC, 2002.
 
-Spencer, Jack. "[Presidential Authority in the War on Terrorism: Iraq and Beyond](http://www.heritage.org/middle-east/report/presidential-authority-the-war-terrorism-iraq-and-beyond)." The Heritage Foundation, 2002.
+Spencer, Jack. "{{% resource_link "298ec3f0-242c-4bcc-b67e-55b6636ba5e2" "Presidential Authority in the War on Terrorism: Iraq and Beyond" %}}." The Heritage Foundation, 2002.
 
-Jones, Terry. "[I'm Losing Patience with My Neighbors, Mr. Bush](http://observer.guardian.co.uk/comment/story/0,6903,882459,00.html)." *The Observer*, January 26, 2003.
+Jones, Terry. "{{% resource_link "36be665c-5cb7-4415-adc1-5bc251d584c0" "I'm Losing Patience with My Neighbors, Mr. Bush" %}}." *The Observer*, January 26, 2003.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 4
@@ -51,9 +51,9 @@ Jones, Terry. "[I'm Losing Patience with My Neighbors, Mr. Bush](http://observer
 Is pornography sexist? Should it be regulated?
 {{< tdclose >}}{{< tdopen >}}
 
-Dworkin, Andrea. "[Pornography Happens to Women](http://www.nostatusquo.com/ACLU/dworkin/PornHappens.html)." Speech presented at Speech, Equality and Harm: Feminist Legal Perspectives on Pornography and Hate Propaganda. University of Chicago Law School, March 6, 1993.
+Dworkin, Andrea. "{{% resource_link "d51bbedf-9ce8-484a-9f60-9c2af8fdee62" "Pornography Happens to Women" %}}." Speech presented at Speech, Equality and Harm: Feminist Legal Perspectives on Pornography and Hate Propaganda. University of Chicago Law School, March 6, 1993.
 
-McElroy, Wendy. "[Banning Pornography Endangers Women](http://www.wendymcelroy.com/isil.htm)." International Society for Individual Liberty pamphlet.
+McElroy, Wendy. "{{% resource_link "09f58420-77a8-453b-bc6b-0f1cffba9558" "Banning Pornography Endangers Women" %}}." International Society for Individual Liberty pamphlet.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 5
@@ -77,7 +77,7 @@ Overton v. Bazzetta 02-94 (2003). Kennedy opinion.
 Should we legalize marijuana? How should we treat other drugs?
 {{< tdclose >}}{{< tdopen >}}
 
-National Institute on Drug Abuse. "[Marijuana: Facts for Teens](http://www.nida.nih.gov/marijbroch/marijteens.html)." 2001.
+National Institute on Drug Abuse. "{{% resource_link "4c96e823-3d02-4bcd-bfe0-36ec5a8d3630" "Marijuana: Facts for Teens" %}}." 2001.
 
 Rey, Joseph M., and Christopher C. Tennant. "Cannabis and Mental Health." *British Medical Journal* (2002): 1183-4.
 
@@ -121,7 +121,7 @@ The Arab-Israeli Conflict: Where can we go from here?
 
 Zuckerman, Mortimer. "The Price of Intransigence." *U.S. News and World Report,* December 12, 2003.
 
-Kazak, Ali. "[Bad Fences Make Bad Neighbors](http://www.palestinemonitor.org/spip/)." October 28, 2003.
+Kazak, Ali. "{{% resource_link "0d463706-d62c-4c68-bd8f-768dbe0d84d7" "Bad Fences Make Bad Neighbors" %}}." October 28, 2003.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 11
@@ -129,9 +129,9 @@ Kazak, Ali. "[Bad Fences Make Bad Neighbors](http://www.palestinemonitor.org/spi
 Should abortion be regulated?
 {{< tdclose >}}{{< tdopen >}}
 
-Thomson, Judith Jarvis. "[A Defense of Abortion](http://www.utdallas.edu/)." *Philosophy and Public Affairs* 1 (1971): 47.
+Thomson, Judith Jarvis. "{{% resource_link "0c0e9d58-28a8-46db-90c4-34e62ad4532d" "A Defense of Abortion" %}}." *Philosophy and Public Affairs* 1 (1971): 47.
 
-Sprengel, Mark K. "[Fundamental Issues](https://www.abortionfacts.com/fundamental-issues)." Heritage House, 1999.
+Sprengel, Mark K. "Fundamental Issues." Heritage House, 1999.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 12
@@ -148,5 +148,5 @@ Gourevitch, Philip. *We Wish to Inform You That Tomorrow We Will Be Killed with 
 {{< tdclose >}}{{< tdopen >}}
 Is it ever right to break the law?
 {{< tdclose >}}{{< tdopen >}}
-Thoreau, Henry David. "[Civil Disobedience](https://www.ibiblio.org/ebooks/Thoreau/Civil%20Disobedience.pdf)." 1849.
+Thoreau, Henry David. "{{% resource_link "a8ea4575-6861-482d-a59a-b42123255705" "Civil Disobedience" %}}." 1849.
 {{< tdclose >}}{{< trclose >}}{{< tbodyclose >}}{{< tableclose >}}

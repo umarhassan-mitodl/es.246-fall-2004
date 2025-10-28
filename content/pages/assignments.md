@@ -15,41 +15,41 @@ In addition to the weekly readings and other assignments, students are expected 
 
 Some English language news sources that we recommend include:
 
-[Aljazeera](http://english.aljazeera.net/HomePage)
+{{% resource_link "8287765a-3ff1-43b6-ac63-d0a22025861b" "Aljazeera" %}}
 
-[The BBC](http://news.bbc.co.uk/)
+{{% resource_link "1b231631-aea0-4c3b-962a-5e0f567b7d6e" "The BBC" %}}
 
-[The Boston Globe](http://www.boston.com/news/globe/)
+{{% resource_link "2f42bead-6bac-4761-bb78-eec310a6a6d6" "The Boston Globe" %}}
 
-[The Economist](http://economist.com/index.html)
+{{% resource_link "edd04461-2b5a-4e7b-b087-e5de7fee5c45" "The Economist" %}}
 
-[The Guardian](http://www.guardian.co.uk/)
+{{% resource_link "2355723e-3e89-4962-a38b-1df76cfc88fb" "The Guardian" %}}
 
-[Haaretz](http://www.haaretz.com/)
+{{% resource_link "fc2a3cf2-db4c-4ac3-bc2c-b8a8e0e7f4c7" "Haaretz" %}}
 
-[Indymedia.org](https://indymedia.org/)
+{{% resource_link "e93bd287-e429-401b-806d-000f4663d740" "Indymedia.org" %}}
 
-[The L.A. Times](http://www.latimes.com/)
+{{% resource_link "7149669a-74db-47ab-acd9-70ea6c80368c" "The L.A. Times" %}}
 
-[Le Monde Diplomatique](http://mondediplo.com/)
+{{% resource_link "510f5b63-02ce-4587-8370-588643c5caba" "Le Monde Diplomatique" %}}
 
-[The Nation](http://www.thenation.com/)
+{{% resource_link "f630d712-9548-4b09-b7d2-7ff2ea157a4f" "The Nation" %}}
 
-[National Review](http://www.nationalreview.com/)
+{{% resource_link "960642cc-03da-443e-afa4-4d0be0dba974" "National Review" %}}
 
-[The New York Times](http://www.nytimes.com/)
+{{% resource_link "a9b4b6e1-5fbc-457d-8e17-20ff0b01a5f5" "The New York Times" %}}
 
-[NPR](http://www.npr.org/)
+{{% resource_link "63638b45-51f4-495b-af8f-d2c26bd456df" "NPR" %}}
 
-[Salon.com](http://salon.com/)
+{{% resource_link "081af9f2-02ef-44e8-ada2-23a718916f0c" "Salon.com" %}}
 
-[Slate](http://www.slate.com/)
+{{% resource_link "3c036de4-1c88-485f-9672-77a860e00bb7" "Slate" %}}
 
-[The Wall Street Journal](http://online.wsj.com/public/us)
+{{% resource_link "4122ab72-518c-4111-bd2d-a90426170549" "The Wall Street Journal" %}}
 
-[The Washington Post](http://www.washingtonpost.com/)
+{{% resource_link "f9506a04-5b48-49d8-9c46-63ca34c801eb" "The Washington Post" %}}
 
-You can also see [world-newspapers.com](http://www.world-newspapers.com/) for an enormous list of newspapers, magazines, and other news sources from around the world.
+You can also see {{% resource_link "0aa21160-d3fe-44fb-92bc-52d8928b3fbc" "world-newspapers.com" %}} for an enormous list of newspapers, magazines, and other news sources from around the world.
 
 {{< tableopen >}}{{< theadopen >}}{{< tropen >}}{{< thopen >}}
 WEEK #
@@ -62,7 +62,7 @@ ASSIGNMENTS
 {{< tdclose >}}{{< tdopen >}}
 Introduction and Political Systems of Thought
 {{< tdclose >}}{{< tdopen >}}
-Take the quiz at [The Political Compass](http://www.politicalcompass.org/).
+Take the quiz at {{% resource_link "d81d6907-1928-4b86-a4d5-8efe8159107c" "The Political Compass" %}}.
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 2
 {{< tdclose >}}{{< tdopen >}}
@@ -109,7 +109,7 @@ Guest Speaker: Toh Ne Win from Goldman Sachs
 In what forms does discrimination exist in our society today? Should the government step in to stop discrimination?
 {{< tdclose >}}{{< tdopen >}}
 
-Look around at [Black People Love Us](http://www.blackpeopleloveus.com/).
+Look around at {{% resource_link "c1cd3430-4e85-4b98-9b7d-1486038e5cdf" "Black People Love Us" %}}.
 
 Find a modern-day work of fiction, movie clip, website, essay, piece of art, song, or other work that you find racist or sexist. Please bring it in if possible and be prepared to discuss it in class.
 
